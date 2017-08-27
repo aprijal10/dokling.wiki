@@ -24,8 +24,7 @@ Masuk form aktualisasi agenda (Form lama), seperti gambar berikut ini:
 Sehingga tampil form (Formulir isian konseling Tes dan HIV) berikut:
 
 ![](http://dokling.bantuanteknis.org/asset/tmp_img/Formulir_Kons_tes_hiv.jpg)
-
 ***
-![](http://dokling.bantuanteknis.org/asset/tmp_img/arsip_surat.jpg
+![](http://dokling.bantuanteknis.org/asset/tmp_img/arsip_surat.jpg)
 
 ![](http://dokling.bantuanteknis.org/asset/tmp_img/view_arsip_surat.jpg)
