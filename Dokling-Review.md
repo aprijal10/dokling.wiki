@@ -18,3 +18,14 @@ PERBAIKAN MODULE:
 ***
 
 ![](http://dokling.bantuanteknis.org/asset/tmp_img/gambar_implementasi_kons.jpg)
+
+Masuk form aktualisasi agenda (Form lama), seperti gambar berikut ini:
+![](http://dokling.bantuanteknis.org/asset/tmp_img/implementasi_jadwal.jpg)
+Sehingga tampil form (Formulir isian konseling Tes dan HIV) berikut:
+
+![](http://dokling.bantuanteknis.org/asset/tmp_img/Formulir_Kons_tes_hiv.jpg)
+
+***
+![](http://dokling.bantuanteknis.org/asset/tmp_img/arsip_surat.jpg
+
+![](http://dokling.bantuanteknis.org/asset/tmp_img/view_arsip_surat.jpg)
