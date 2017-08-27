@@ -3,8 +3,8 @@
 ***
 
 PERBAIKAN MODULE:
-* Modul Implementasi Konselor 
-* Modul Form baru (Formulir Konseling dan Tes HIV)
+* Module Implementasi Konselor 
+* Module Form baru (Formulir Konseling dan Tes HIV)
 * Adding Module Manajemen Surat (Arsip Surat)
 * Adding Module Eksport File Zip (Ada 2 format file didalam zip: 1. Format Excel dan 2. Format .SQL) dan telah sesuai dengan table import ke Aplikasi SIHA)
   dan ada fiture (Download Arsip File Zip yang sudah dieksport yang sewaktu-waktu bisa diambil kembali, bisa sewaktu-waktu dipergunakan lagi)
