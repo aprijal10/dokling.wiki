@@ -15,3 +15,6 @@ PERBAIKAN MODULE:
   
 
 
+***
+
+![](http://dokling.bantuanteknis.org/asset/tmp_img/gambar_implementasi_kons.jpg)
