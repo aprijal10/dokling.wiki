@@ -16,13 +16,6 @@ Berikut perbaikan dan penambahan modul Dokling:
 
 **3. Penambahan Fitur Notifikasi**
      Dengan penambahan fitur notifikasi ini akan memperinteraktif user/PKM/CSO dalam melakukan request agenda.
-     
-     ![](http://dokling.bantuanteknis.org/asset/tmp_img/notifikasi_request.jpg)
-     
      Begitu juga dapat melihat informasi jumlah Request Agenda Baru dan Agenda yang belum dilakukan Aktualisasi Kegiatan.
-     
-    
-    
-  
-   
-   
+     ![](http://dokling.bantuanteknis.org/asset/tmp_img/notifikasi_request.jpg)
+     ![](http://dokling.bantuanteknis.org/asset/tmp_img/notif.jpg)
