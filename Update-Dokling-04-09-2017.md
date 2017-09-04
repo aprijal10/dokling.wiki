@@ -2,6 +2,7 @@ Berikut perbaikan dan penambahan modul Dokling:
 ***
 
 **1. Penambahan Field untuk Table: _tbl_agenda**
+
    ![](http://dokling.bantuanteknis.org/asset/tmp_img/field_add.jpg)
    Yang digunakan untum normalisasi dan restore table Agenda,
 
@@ -15,11 +16,9 @@ Berikut perbaikan dan penambahan modul Dokling:
 
 **3. Penambahan Fitur Notifikasi**
      Dengan penambahan fitur notifikasi ini akan memperinteraktif user/PKM/CSO dalam melakukan request agenda.
-     Begitu juga dapat melihat informasi jumlah Request Agenda Baru dan Agenda yang belum dilakukan Aktualisasi Kegiatan
+     Begitu juga dapat melihat informasi jumlah Request Agenda Baru dan Agenda yang belum dilakukan Aktualisasi Kegiatan.
      
-     ![](http://dokling.bantuanteknis.org/asset/tmp_img/notif.jpg)
-
-     ![](http://dokling.bantuanteknis.org/asset/tmp_img/notifikasi_request.jpg)
+     
      
      
     
