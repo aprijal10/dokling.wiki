@@ -19,7 +19,7 @@ Berikut perbaikan dan penambahan modul Dokling:
      Begitu juga dapat melihat informasi jumlah Request Agenda Baru dan Agenda yang belum dilakukan Aktualisasi Kegiatan.
      
      
-     
+     ![](http://dokling.bantuanteknis.org/asset/tmp_img/notifikasi_request.jpg)
      
     
   
